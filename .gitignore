@@ -1,0 +1,29 @@
+# ===== Secrets : jamais sur GitHub =====
+/config/secrets.php
+/config/gitignore
+.env
+.env.*
+*.local.php
+
+# ===== Dependances (reinstallees par "composer install") =====
+/vendor/
+
+# ===== Fichiers envoyes par les utilisateurs : on garde seulement les dossiers vides =====
+/uploads/**
+!/uploads/**/
+!/uploads/**/.gitkeep
+
+# ===== Dumps et sauvegardes (le schema database.sql reste publie) =====
+*.sql
+!/database.sql
+*.bak
+*.old
+*.zip
+*.log
+
+# ===== Editeurs et systeme =====
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
